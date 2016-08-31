@@ -29,3 +29,5 @@ Sorted sentences:
 Total count of sentences:
 ![total count of sentences](https://cloud.githubusercontent.com/assets/16812117/18145287/2bb7fb5c-6f90-11e6-944b-ce9ebe8cbc7c.png)
 
+Spark web UI:
+![spark web UI](https://cloud.githubusercontent.com/assets/16812117/18145900/cbd25900-6f92-11e6-984b-3bcaa31d533f.png)
