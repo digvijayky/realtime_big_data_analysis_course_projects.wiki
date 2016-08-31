@@ -16,18 +16,18 @@ The program to count sentences in a file is written in Scala. The structure of p
 
 ## Screenshots:
 
-#Input file:
+###Input file:
 
 ![Input file](https://cloud.githubusercontent.com/assets/16812117/18145080/424c003a-6f8f-11e6-90c3-953c619a9945.png)
 
-#Sentence count:
+###Sentence count:
 ![sentence count](https://cloud.githubusercontent.com/assets/16812117/18145286/2bb7414e-6f90-11e6-9487-5e015d81f79f.png)
 
-#Sorted sentences:
+###Sorted sentences:
 ![sorted sentences](https://cloud.githubusercontent.com/assets/16812117/18145299/320f1ee0-6f90-11e6-8813-c5493006ad1e.png)
 
-#Total count of sentences:
+###Total count of sentences:
 ![total count of sentences](https://cloud.githubusercontent.com/assets/16812117/18145287/2bb7fb5c-6f90-11e6-944b-ce9ebe8cbc7c.png)
 
-#Spark web UI:
+###Spark web UI:
 ![spark web UI](https://cloud.githubusercontent.com/assets/16812117/18145900/cbd25900-6f92-11e6-984b-3bcaa31d533f.png)
