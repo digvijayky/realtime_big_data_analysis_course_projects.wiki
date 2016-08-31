@@ -36,4 +36,4 @@ The program to count sentences in a file is written in Scala. The structure of p
 
 1. http://spark.apache.org/docs/latest/programming-guide.html
 
-2. https://en.wikipedia.org/wiki/Dina_Katabi 
+2. [data reference] https://en.wikipedia.org/wiki/Dina_Katabi 
