@@ -47,6 +47,9 @@ The structure of the program is as follows:
 
 ![Filtered 4-Grams containing word "MIT"](https://cloud.githubusercontent.com/assets/16812117/18336388/6bc3ba30-754c-11e6-8a63-e835867ad6e9.png)
 
+###Filtered 4-Grams containing word "MIT":
+
+![Filtered 4-Grams containing word "MIT"](https://cloud.githubusercontent.com/assets/16812117/18337499/e23c657c-7556-11e6-9fe6-d677371dba38.png)
 
 ##References:
 
