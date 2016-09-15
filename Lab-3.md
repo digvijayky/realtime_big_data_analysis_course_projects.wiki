@@ -43,10 +43,6 @@ https://github.com/digvijayky/Real-time-big-data-analytics/blob/master/lab%203/d
 
 ![Video generated](https://cloud.githubusercontent.com/assets/16812117/18538444/c0761334-7ad3-11e6-81b0-b14edad34045.jpg)
 
-###MapReduce diagram:
-
-![Filtered 4-Grams containing word "MIT"](https://cloud.githubusercontent.com/assets/16812117/18337499/e23c657c-7556-11e6-9fe6-d677371dba38.png)
-
 ##References:
 
 1. http://openimaj.org/
