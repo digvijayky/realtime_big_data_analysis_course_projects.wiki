@@ -16,4 +16,4 @@ The program written in Java uses OpenIMAJ for facedetection and hand writing rec
 
 2. http://openimaj.org/tutorial/eigenfaces.html
 
-3.https://github.com/openimaj/openimaj/blob/master/demos/sandbox/src/main/java/org/openimaj/ml/neuralnet/HandWritingNeuralNetENCOG.java
+3. https://github.com/openimaj/openimaj/blob/master/demos/sandbox/src/main/java/org/openimaj/ml/neuralnet/HandWritingNeuralNetENCOG.java
