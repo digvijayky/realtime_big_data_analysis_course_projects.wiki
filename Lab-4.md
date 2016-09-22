@@ -3,7 +3,7 @@ Face detection using OpenImaj.
 
  
 ## Implementation:
-The program written in Java uses OpenIMAJ for facedetection and hand writing recognition.
+The program written in Java uses OpenIMAJ for facedetection and hand writing recognition. OpenIMAJ has very few neural network libraries to use in my project, I can only find one, HandWriting recognition and used that in this assignment.
 
 ###Multiple facial keypoint detection:
 
@@ -15,3 +15,5 @@ The program written in Java uses OpenIMAJ for facedetection and hand writing rec
 1. http://openimaj.org/openimaj-image/faces/dependencies.html
 
 2. http://openimaj.org/tutorial/eigenfaces.html
+
+3.https://github.com/openimaj/openimaj/blob/master/demos/sandbox/src/main/java/org/openimaj/ml/neuralnet/HandWritingNeuralNetENCOG.java
