@@ -32,28 +32,29 @@ OpenCV
 scikit-image 
 
 ##References:
-[1]. Vinyals, Oriol, et al. "Show and Tell: Lessons learned from the 2015 MSCOCO Image Captioning Challenge." (2016).
-
-[2]. He, Kaiming, et al. "Deep residual learning for image recognition." arXiv preprint arXiv:1512.03385 (2015).
-
-[3]. https://github.com/tensorflow/tensorflow
-
-[4]. Donahue, Jeffrey, et al. "Long-term recurrent convolutional networks for visual recognition and description." Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2015.
-
-[5]. Cho, Kyunghyun, Aaron Courville, and Yoshua Bengio. "Describing multimedia content using attention-based encoder-decoder networks." IEEE Transactions on Multimedia 17.11 (2015): 1875-1886.
-
-[6].  https://research.googleblog.com/
-
-[7]. https://github.com/tensorflow/models/tree/master/im2txt#a-note-on-hardware-and-training-time
-
-[8]. https://github.com/jazzsaxmafia/show_and_tell.tensorflow
-
-[9]. http://mscoco.org/
-
-[10]. http://shannon.cs.illinois.edu/DenotationGraph/
 
 1. http://openimaj.org/openimaj-image/faces/dependencies.html
 
 2. http://openimaj.org/tutorial/eigenfaces.html
 
 3. https://github.com/openimaj/openimaj/blob/master/demos/sandbox/src/main/java/org/openimaj/ml/neuralnet/HandWritingNeuralNetENCOG.java
+
+4. Vinyals, Oriol, et al. "Show and Tell: Lessons learned from the 2015 MSCOCO Image Captioning Challenge." (2016).
+
+5. He, Kaiming, et al. "Deep residual learning for image recognition." arXiv preprint arXiv:1512.03385 (2015).
+
+6. https://github.com/tensorflow/tensorflow
+
+7. Donahue, Jeffrey, et al. "Long-term recurrent convolutional networks for visual recognition and description." Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2015.
+
+8. Cho, Kyunghyun, Aaron Courville, and Yoshua Bengio. "Describing multimedia content using attention-based encoder-decoder networks." IEEE Transactions on Multimedia 17.11 (2015): 1875-1886.
+
+9.  https://research.googleblog.com/
+
+10. https://github.com/tensorflow/models/tree/master/im2txt#a-note-on-hardware-and-training-time
+
+11. https://github.com/jazzsaxmafia/show_and_tell.tensorflow
+
+12. http://mscoco.org/
+
+13. http://shannon.cs.illinois.edu/DenotationGraph/
