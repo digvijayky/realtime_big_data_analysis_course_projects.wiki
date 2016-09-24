@@ -52,20 +52,6 @@ scikit-image
 
 [10]. http://shannon.cs.illinois.edu/DenotationGraph/
 
-
-
-
-
-
-
-
-
-
-
-
-
-##References:
-
 1. http://openimaj.org/openimaj-image/faces/dependencies.html
 
 2. http://openimaj.org/tutorial/eigenfaces.html
