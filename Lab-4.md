@@ -12,6 +12,9 @@ The program written in Java uses OpenIMAJ for facedetection and hand writing rec
 
 ##Image captioning:
 A automatic image captioning system for video frames is designed using Tensorflow-Inception Architecture. It can be helpful in assisting blind people. 
+![Main Frames](https://cloud.githubusercontent.com/assets/16812117/18806285/a7fbd624-81ed-11e6-93aa-27ed781d541a.png)
+
+Image credit:  http://arxiv.org/pdf/1609.06647v1.pdf
 
 ##Data sources:
 Microsoft COCO image caption generation, object segmentation and dataset for training the inception architecture. 
