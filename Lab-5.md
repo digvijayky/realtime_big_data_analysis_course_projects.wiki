@@ -39,7 +39,7 @@ The model is trained for only 40 hours, it isn't producing good enough results. 
 
 ![](https://cloud.githubusercontent.com/assets/16812117/18941133/0f398a86-85d4-11e6-9226-1e56bad4ca31.png)
 
-##References:
+##References: This system uses various frameworks and data sets found in the following links.
 
 1. http://tensorflow.org/
 
@@ -48,3 +48,5 @@ The model is trained for only 40 hours, it isn't producing good enough results. 
 3. https://github.com/Russell91/TensorBox/tree/master/utils
 
 4. Stewart, Russell, and Mykhaylo Andriluka. "End-to-end people detection in crowded scenes." arXiv preprint arXiv:1506.04878 (2015).
+
+5. http://datasets.d2.mpi-inf.mpg.de/brainwash/brainwash.tar
