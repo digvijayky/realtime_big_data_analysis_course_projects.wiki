@@ -50,3 +50,5 @@ The model is trained for only 40 hours, it isn't producing good enough results. 
 4. Stewart, Russell, and Mykhaylo Andriluka. "End-to-end people detection in crowded scenes." arXiv preprint arXiv:1506.04878 (2015).
 
 5. http://datasets.d2.mpi-inf.mpg.de/brainwash/brainwash.tar
+
+6. http://www.vision.caltech.edu/Image_Datasets/CaltechPedestrians/index.html
