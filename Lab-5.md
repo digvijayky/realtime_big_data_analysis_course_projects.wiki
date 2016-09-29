@@ -37,4 +37,6 @@ The model is trained for only 40 hours, it isn't producing good enough results. 
 
 2. https://github.com/tensorflow/tensorflow
 
-3. https://github.com/Russell91/TensorBox
+3. https://github.com/Russell91/TensorBox/tree/master/utils
+
+ 
