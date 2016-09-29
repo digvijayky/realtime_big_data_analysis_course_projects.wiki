@@ -39,4 +39,4 @@ The model is trained for only 40 hours, it isn't producing good enough results. 
 
 3. https://github.com/Russell91/TensorBox/tree/master/utils
 
- 
+4. Stewart, Russell, and Mykhaylo Andriluka. "End-to-end people detection in crowded scenes." arXiv preprint arXiv:1506.04878 (2015).
