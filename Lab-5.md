@@ -21,7 +21,7 @@ Brainwash dataset
 
 ![](https://cloud.githubusercontent.com/assets/16812117/18941050/3b5d2632-85d3-11e6-816b-b0f202461c67.PNG)
 
-![](https://cloud.githubusercontent.com/assets/16812117/18941050/3b5d2632-85d3-11e6-816b-b0f202461c67.PNG)
+![](https://cloud.githubusercontent.com/assets/16812117/18941072/735f311a-85d3-11e6-84bd-b349ab2c3bfd.png)
 
 ![](https://cloud.githubusercontent.com/assets/16812117/18941101/bba58352-85d3-11e6-9135-b14c64b8e30a.png)
 
