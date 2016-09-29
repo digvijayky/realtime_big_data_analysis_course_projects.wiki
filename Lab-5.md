@@ -15,21 +15,21 @@ Brainwash dataset
 
 ###Training
 
-![Main Frames](https://cloud.githubusercontent.com/assets/16812117/18941026/f5eaef9e-85d2-11e6-9910-b1cee31bdeeb.png)
+![](https://cloud.githubusercontent.com/assets/16812117/18941026/f5eaef9e-85d2-11e6-9910-b1cee31bdeeb.png)
 
 ###Visualization using Tensorboard
 
-(https://cloud.githubusercontent.com/assets/16812117/18941050/3b5d2632-85d3-11e6-816b-b0f202461c67.PNG)
+![](https://cloud.githubusercontent.com/assets/16812117/18941050/3b5d2632-85d3-11e6-816b-b0f202461c67.PNG)
 
-(https://cloud.githubusercontent.com/assets/16812117/18941050/3b5d2632-85d3-11e6-816b-b0f202461c67.PNG)
+![](https://cloud.githubusercontent.com/assets/16812117/18941050/3b5d2632-85d3-11e6-816b-b0f202461c67.PNG)
 
-(https://cloud.githubusercontent.com/assets/16812117/18941101/bba58352-85d3-11e6-9135-b14c64b8e30a.png)
+![](https://cloud.githubusercontent.com/assets/16812117/18941101/bba58352-85d3-11e6-9135-b14c64b8e30a.png)
 
 ### Evaluation IPython notebook
 
 The model is trained for only 40 hours, it isn't producing good enough results. But once the training is complete, it can be tested using the IPython notebook.
 
-(https://cloud.githubusercontent.com/assets/16812117/18941133/0f398a86-85d4-11e6-9226-1e56bad4ca31.png)
+![](https://cloud.githubusercontent.com/assets/16812117/18941133/0f398a86-85d4-11e6-9226-1e56bad4ca31.png)
 
 ##References:
 
