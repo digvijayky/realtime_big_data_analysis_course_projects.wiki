@@ -16,6 +16,8 @@ Further I am also planning to make this system to learn in real-time. The idea s
 
 The entire system has to be setup and configured, build models are too large (around 100 GB) to be pushed onto GitHub. I will upload sample checkpoints towards end of the project.
 
+Video: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3aff3959-f69d-4573-9c19-a0af0623d1e3
+
 ##References: 
 
 1. https://tensorflow.github.io/serving/
