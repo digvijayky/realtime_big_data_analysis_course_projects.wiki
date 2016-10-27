@@ -12,7 +12,7 @@ Currently my implementation is as follows:
 
 The idea is to extract audio streams from videos and send them over to Tensorflow server and recognize speech in the video. My previous work on this project can caption videos. The current state of the project is thus having two separate systems for working on audio and video frames. Hopefully, I will figure out a way to integrate them together. "Tensorflow Serving" is playing the part of Storm and gRPC framework is playing the part of Kafka.
 
-Video: 
+Video: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a75b607a-d023-4485-977a-562b91990ca2
 
 ##References: 
 
