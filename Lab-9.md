@@ -21,3 +21,5 @@ Video:
 2. https://github.com/ibab/tensorflow-wavenet
 
 3. https://deepmind.com/blog/wavenet-generative-model-raw-audio/
+
+4. http://homepages.inf.ed.ac.uk/jyamagis/page3/page58/page58.html
